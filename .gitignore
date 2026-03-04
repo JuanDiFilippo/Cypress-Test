@@ -1,0 +1,14 @@
+node_modules/
+cypress/videos/
+cypress/screenshots/
+coverage/
+.env
+.DS_Store
+npm-debug.log
+package-lock.jsonnode_modules/
+.vscode/
+.DS_Store
+cypress/videos/
+cypress/screenshots/
+.env
+/.idea/
