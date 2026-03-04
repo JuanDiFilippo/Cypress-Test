@@ -22,9 +22,52 @@ npm run cypress:open
 4. Ejecutar tests (headless / CI)
 
 ```bash
-npm test
+# CypressTestStore
+
+![CI](https://github.com/JuanDiFilippo/Cypress-Test/actions/workflows/cypress.yml/badge.svg?branch=main)
+
+Repositorio con pruebas Cypress. Contiene la suite de ejemplo y el test principal `SmokeTestBank.cy.js`.
+
+Instrucciones rápidas:
+
+1) Requisitos
+
+- Node.js (v16+ recomendado)
+- npm o yarn
+
+2) Instalar dependencias
+
+```bash
+npm install
 ```
 
-Notas:
-- Ajusta `cypress.config.js` `baseUrl` según la aplicación que estés probando.
-- No subas `node_modules` ni las carpetas `cypress/videos`/`cypress/screenshots`.
+3) Ejecutar Cypress (interactivo)
+
+```bash
+npx cypress open
+```
+
+4) Ejecutar un test específico (headless)
+
+```bash
+npx cypress run --spec "cypress/e2e/SmokeTestBank.cy.js"
+```
+
+También puedes usar los scripts npm:
+
+```bash
+npm run cypress:open    # abre la UI
+npm run cypress:run     # ejecuta todos los tests en modo headless
+```
+
+CI
+
+Este repositorio incluye un workflow de GitHub Actions en `.github/workflows/cypress.yml` que ejecuta las pruebas en pushes a `main`.
+
+Notas
+
+- Ajusta `cypress.config.js` `baseUrl` según la aplicación bajo prueba.
+- No subir `node_modules` ni las carpetas `cypress/videos` y `cypress/screenshots`.
+- La rama con las pruebas subidas desde esta máquina es `upload-tests`.
+
+Si querés, puedo ejecutar ahora el test `SmokeTestBank.cy.js` localmente o dejar listo todo para CI.
