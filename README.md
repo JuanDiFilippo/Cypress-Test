@@ -64,10 +64,20 @@ CI
 
 Este repositorio incluye un workflow de GitHub Actions en `.github/workflows/cypress.yml` que ejecuta las pruebas en pushes a `main`.
 
-Notas
-
-- Ajusta `cypress.config.js` `baseUrl` según la aplicación bajo prueba.
-- No subir `node_modules` ni las carpetas `cypress/videos` y `cypress/screenshots`.
-- La rama con las pruebas subidas desde esta máquina es `upload-tests`.
-
 Si querés, puedo ejecutar ahora el test `SmokeTestBank.cy.js` localmente o dejar listo todo para CI.
+
+Test específico: OrangeHRM
+
+El test de ejemplo `orangehrm_login.cy.js` usa el sitio de demo de OrangeHRM. Para ejecutarlo localmente en modo headless:
+
+```bash
+npx cypress run --spec "cypress/e2e/orangehrm_login.cy.js"
+```
+
+URL usada por el test: https://opensource-demo.orangehrmlive.com/
+
+También podés abrir la UI e inspeccionar el test con:
+
+```bash
+npx cypress open
+```
